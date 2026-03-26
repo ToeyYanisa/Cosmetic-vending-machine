@@ -1,0 +1,32 @@
+{
+  "categories": ["Lips", "Face", "Eyes", "Skincare", "Tools"],
+  "products": [
+    { "id": "l1", "name": "ลิปบาล์มสตรอว์เบอร์รี่", "category": "Lips", "price": 39, "stock": 20, "imageAsset": "assets/images/lip1.jpg", "hit": false },
+    { "id": "l2", "name": "ลิปกลอสใสวาว", "category": "Lips", "price": 59, "stock": 15, "imageAsset": "assets/images/lip2.webp", "hit": false, "options": { "เฉดสี": ["Crystal", "Coral", "Rose", "Gold Sparkle"] } },
+    { "id": "l3", "name": "ลิปแมตต์ติดทน 24ชม.", "category": "Lips", "price": 99, "stock": 10, "imageAsset": "assets/images/lip3.webp", "hit": true, "options": { "เฉดสี": ["#01 Peach Nude", "#02 Rose Pink", "#03 Plum"] } },
+    { "id": "l4", "name": "ลิปทิ้นต์เกาหลี", "category": "Lips", "price": 79, "stock": 18, "imageAsset": "assets/images/lip4.jpg", "hit": true, "options": { "เฉดสี": ["Cherry Red", "Apricot", "Coral Orange"] } },
+    { "id": "l5", "name": "ลิปบาล์มมะพร้าว", "category": "Lips", "price": 49, "stock": 25, "imageAsset": "assets/images/lip5.jpg", "hit": false },
+
+    { "id": "f1", "name": "แป้งพัฟ Oil-Control", "category": "Face", "price": 129, "stock": 8, "imageAsset": "assets/images/face1.jpg", "hit": true, "options": { "เฉดสี": ["#01 Light", "#02 Natural", "#03 Tan"] } },
+    { "id": "f2", "name": "คอนซีลเลอร์บางเบา", "category": "Face", "price": 99, "stock": 12, "imageAsset": "assets/images/face2.webp", "hit": false, "options": { "โทน": ["Ivory", "Beige", "Sand"] } },
+    { "id": "f3", "name": "รองพื้นเนื้อแมตต์", "category": "Face", "price": 159, "stock": 10, "imageAsset": "assets/images/face3.jpg", "hit": false, "options": { "โทนผิว": ["Fair", "Medium", "Warm", "Olive"] } },
+    { "id": "f4", "name": "บลัชออนโทนชมพูพีช", "category": "Face", "price": 89, "stock": 16, "imageAsset": "assets/images/face4.webp", "hit": true, "options": { "เฉดสี": ["Peach", "Rose", "Coral"] } },
+    { "id": "f5", "name": "ไฮไลท์เตอร์ประกายมุก", "category": "Face", "price": 119, "stock": 7, "imageAsset": "assets/images/face5.webp", "hit": false, "options": { "โทน": ["Champagne", "Rose Gold", "Silver Glow"] } },
+
+    { "id": "e1", "name": "มาสคาร่ากันน้ำ", "category": "Eyes", "price": 109, "stock": 6, "imageAsset": "assets/images/eye1.jpg", "hit": true },
+    { "id": "e2", "name": "อายแชโดว์พาเลตต์ 9 สี", "category": "Eyes", "price": 179, "stock": 8, "imageAsset": "assets/images/eye2.jpg", "hit": true, "options": { "พาเลตต์": ["Peach Dream", "Smoky Brown", "Rose Night", "Sunset Glow"] } },
+    { "id": "e3", "name": "ดินสอเขียนคิ้วเนื้อครีม", "category": "Eyes", "price": 59, "stock": 20, "imageAsset": "assets/images/eye3.jpg", "hit": false, "options": { "สี": ["Dark Brown", "Ash Brown", "Soft Black"] } },
+    { "id": "e4", "name": "อายไลเนอร์หัวแปรง", "category": "Eyes", "price": 79, "stock": 14, "imageAsset": "assets/images/eye4.jpg", "hit": false },
+    { "id": "e5", "name": "ขนตาปลอมธรรมชาติ", "category": "Eyes", "price": 49, "stock": 30, "imageAsset": "assets/images/eye5.jpg", "hit": false },
+    { "id": "s1", "name": "สเปรย์น้ำแร่ 50ml", "category": "Skincare", "price": 59, "stock": 10, "imageAsset": "assets/images/skin1.webp", "hit": false },
+    { "id": "s2", "name": "โฟมล้างหน้า Vit C", "category": "Skincare", "price": 89, "stock": 12, "imageAsset": "assets/images/skin2.jpg", "hit": true },
+    { "id": "s3", "name": "ครีมกันแดด SPF 50+", "category": "Skincare", "price": 129, "stock": 8, "imageAsset": "assets/images/skin3.webp", "hit": false },
+    { "id": "s4", "name": "เซรั่มบำรุงผิวหน้า", "category": "Skincare", "price": 199, "stock": 5, "imageAsset": "assets/images/skin4.webp", "hit": false },
+
+    { "id": "t1", "name": "กระดาษซับมัน", "category": "Tools", "price": 35, "stock": 15, "imageAsset": "assets/images/tool1.png", "hit": false },
+    { "id": "t2", "name": "ที่ดัดขนตาโค้งรับตา", "category": "Tools", "price": 59, "stock": 10, "imageAsset": "assets/images/tool2.jpg", "hit": false },
+    { "id": "t3", "name": "แปรงแต่งหน้าเซ็ต 5 ชิ้น", "category": "Tools", "price": 199, "stock": 5, "imageAsset": "assets/images/tool3.jpg", "hit": false },
+    { "id": "t4", "name": "พัฟฟองน้ำแต่งหน้า", "category": "Tools", "price": 49, "stock": 20, "imageAsset": "assets/images/tool4.jpg", "hit": false, "options": { "รูปทรง": ["กลม", "น้ำตา", "ปลายแหลม"] } },
+    { "id": "t5", "name": "กระจกพกพาลายการ์ตูน", "category": "Tools", "price": 79, "stock": 15, "imageAsset": "assets/images/tool5.jpg", "hit": false, "options": { "ลาย": ["หมาปุกปุยขาว", "ตัวหนังสือ", "หัวใจแดง"] } }
+  ]
+}
